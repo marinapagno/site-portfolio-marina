@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Marina Pagno — Portfólio" />
+  <title>Marina Pagno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header id="site-header">
+    <nav class="nav-inner">
+      <a href="#home" class="logo">MP.</a>
+      <ul class="nav-links">
+        <li><a href="#about"    data-i18n="nav.about"></a></li>
+        <li><a href="#projects" data-i18n="nav.projects"></a></li>
+        <li><a href="#contact"  data-i18n="nav.contact"></a></li>
+      </ul>
+      <button id="lang-toggle" aria-label="Toggle language">EN</button>
+    </nav>
+  </header>
+
+  <!-- ── HERO ─────────────────────────────────── -->
+  <section id="home">
+    <div class="hero-layout">
+
+      <div class="hero-text">
+        <p class="label reveal" data-i18n="hero.label"></p>
+        <h1 class="hero-name reveal">
+          Marina<br><em>Pagno</em>
+        </h1>
+        <p class="hero-tagline reveal" data-i18n="hero.tagline"></p>
+        <a href="#projects" class="btn-primary reveal" data-i18n="hero.cta"></a>
+      </div>
+
+      <div class="hero-deco" aria-hidden="true">
+        <div class="deco-sage"></div>
+        <div class="deco-lavender"></div>
+        <div class="deco-accent"></div>
+      </div>
+
+    </div>
+    <p class="scroll-hint" aria-hidden="true">scroll ↓</p>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────── -->
+  <section id="about">
+    <div class="section-num" aria-hidden="true">01</div>
+    <div class="about-layout">
+
+      <div class="about-heading">
+        <span class="label reveal" data-i18n="about.label"></span>
+        <h2 class="reveal" data-i18n="about.title"></h2>
+        <img src="assets/images/RSF-4004.jpg" alt="Marina Pagno" class="about-photo">
+      </div>
+
+      <div class="about-body reveal">
+        <p data-i18n="about.body"></p>
+        <ul class="skills-list">
+          <li>Comunicação Social - Jornalismo · UFRGS </li>
+          <li>Engenharia de Software · Instituto Infnet</li>
+          <li>HTML · CSS · JavaScript</li>
+          <li>Estratégias digitais</li>
+          <li>Assessoria de imprensa</li>
+        </ul>
+
+        <p class="awards" data-i18n="about.awards"></p>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ──────────────────────────────── -->
+  <section id="projects">
+    <div class="section-num" aria-hidden="true">02</div>
+
+    <div class="projects-header">
+      <div class="reveal">
+        <span class="label" data-i18n="projects.label"></span>
+        <h2 data-i18n="projects.title"></h2>
+      </div>
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all"        data-i18n="filter.all"></button>
+        <button class="filter-btn"        data-filter="digital"    data-i18n="filter.journalism"></button>
+        <button class="filter-btn"        data-filter="dev"        data-i18n="filter.dev"></button>
+        <button class="filter-btn"        data-filter="assessoria" data-i18n="filter.pr"></button>
+        <button class="filter-btn"        data-filter="redacao"    data-i18n="filter.newsroom"></button>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal" data-category="digital">
+        <span class="card-tag" data-i18n="filter.journalism"></span>
+        <h3 data-i18n="projects.j3.title"></h3>
+        <p  data-i18n="projects.j3.desc"></p>
+        <a href="https://www.instagram.com/pauloteixeira13/reel/C7AJD3qRYSC/" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="digital">
+        <span class="card-tag" data-i18n="filter.journalism"></span>
+        <h3 data-i18n="projects.j4.title"></h3>
+        <p  data-i18n="projects.j4.desc"></p>
+        <a href="https://www.instagram.com/reel/DWmpMvFCLiM/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="digital">
+        <span class="card-tag" data-i18n="filter.journalism"></span>
+        <h3 data-i18n="projects.j1.title"></h3>
+        <p  data-i18n="projects.j1.desc"></p>
+        <a href="https://www.instagram.com/p/CTPzPGCCO99/" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="digital">
+        <span class="card-tag" data-i18n="filter.journalism"></span>
+        <h3 data-i18n="projects.j2.title"></h3>
+        <p  data-i18n="projects.j2.desc"></p>
+        <a href="https://www.instagram.com/reels/DEh0z_0pggR/" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="dev">
+        <span class="card-tag" data-i18n="filter.dev"></span>
+        <h3 data-i18n="projects.d1.title"></h3>
+        <p  data-i18n="projects.d1.desc"></p>
+        <a href="#" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="dev">
+        <span class="card-tag" data-i18n="filter.dev"></span>
+        <h3 data-i18n="projects.d2.title"></h3>
+        <p  data-i18n="projects.d2.desc"></p>
+        <a href="https://marilurdesantos.adv.br/" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="dev">
+        <span class="card-tag" data-i18n="filter.dev"></span>
+        <h3 data-i18n="projects.d3.title"></h3>
+        <p  data-i18n="projects.d3.desc"></p>
+        <a href="https://github.com/marinapagno" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="assessoria">
+        <span class="card-tag" data-i18n="filter.pr"></span>
+        <h3 data-i18n="projects.a1.title"></h3>
+        <p  data-i18n="projects.a1.desc"></p>
+        <a href="https://www.gov.br/saude/pt-br/assuntos/noticias/2021/janeiro/entenda-a-ordem-de-vacinacao-contra-a-covid-19-entre-os-grupos-prioritarios" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="assessoria">
+        <span class="card-tag" data-i18n="filter.pr"></span>
+        <h3 data-i18n="projects.a3.title"></h3>
+        <p  data-i18n="projects.a3.desc"></p>
+        <a href="https://sindicerv.com.br/noticias/imposto-seletivo-sindicerv-defende-tributacao-por-teor-alcoolico-em-seminario-na-camara/" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="assessoria">
+        <span class="card-tag" data-i18n="filter.pr"></span>
+        <h3 data-i18n="projects.a2.title"></h3>
+        <p  data-i18n="projects.a2.desc"></p>
+        <a href="https://www.sulgas.com.vc/sulgas-adota-tecnologia-pioneira-no-brasil-no-combate-a-fraudes-na-medicao-de-gas-natural/" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="redacao">
+        <span class="card-tag" data-i18n="filter.newsroom"></span>
+        <h3 data-i18n="projects.r1.title"></h3>
+        <p  data-i18n="projects.r1.desc"></p>
+        <a href="https://g1.globo.com/saude/noticia/2023/05/20/mamografia-entidades-e-ministerio-divergem-sobre-idade-minima-para-exame-de-rotina-veja-como-funciona.ghtml" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+      <article class="project-card reveal" data-category="redacao">
+        <span class="card-tag" data-i18n="filter.newsroom"></span>
+        <h3 data-i18n="projects.r2.title"></h3>
+        <p  data-i18n="projects.r2.desc"></p>
+        <a href="https://gauchazh.clicrbs.com.br/saude/noticia/2022/01/ataque-hacker-atingiu-principal-sistema-do-ministerio-da-saude-quase-um-mes-depois-ainda-ha-apagao-na-divulgacao-de-dados-cky3edcfi00620188max7b9o4.html" class="card-link" data-i18n="projects.viewLink"></a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── CONTACT ──────────────────────────────── -->
+  <section id="contact">
+    <div class="section-num" aria-hidden="true">03</div>
+    <div class="contact-layout">
+
+      <div class="contact-heading">
+        <span class="label reveal" data-i18n="contact.label"></span>
+        <h2 class="reveal" data-i18n="contact.title"></h2>
+      </div>
+
+      <div class="contact-body reveal">
+        <p data-i18n="contact.body"></p>
+        <a href="mailto:marina.pagno@gmail.com" class="contact-email">marina.pagno@gmail.com</a>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/marinapagno" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/marinapagno" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <span>Marina Pagno &copy; <span id="year"></span></span>
+      <span class="footer-made" data-i18n="footer.made"></span>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
