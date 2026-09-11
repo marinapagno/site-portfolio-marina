@@ -464,14 +464,9 @@ section > *:not(.section-num) { position: relative; z-index: 1; }
   align-self: flex-start;
 }
 
-[data-category="digital"] .card-tag {
+[data-category="product"] .card-tag {
   background: var(--sage);
   color: var(--sage-deep);
-}
-
-[data-category="assessoria"] .card-tag {
-  background: var(--lavender);
-  color: var(--lavender-deep);
 }
 
 [data-category="dev"] .card-tag {
@@ -479,9 +474,9 @@ section > *:not(.section-num) { position: relative; z-index: 1; }
   color: var(--blush-deep);
 }
 
-[data-category="redacao"] .card-tag {
-  background: var(--surface-alt);
-  color: var(--muted);
+[data-category="comms"] .card-tag {
+  background: var(--lavender);
+  color: var(--lavender-deep);
 }
 
 .project-card h3 { color: var(--text); }

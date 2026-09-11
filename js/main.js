@@ -32,32 +32,39 @@ document.querySelectorAll(".hero-text > *").forEach((el, i) => {
 });
 
 /* ── Project filter ───────────────────────────────── */
-  const filterBtns = document.querySelectorAll(".filter-btn");
-  const projectCards = document.querySelectorAll(".project-card");
+const filterBtns = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-card");
 
-  filterBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      filterBtns.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
+filterBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    filterBtns.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
 
-      const filter = btn.dataset.filter;
+    const filter = btn.dataset.filter;
 
-      projectCards.forEach((card) => {
-        const matches = filter === "all" || card.dataset.category === filter;
+    projectCards.forEach((card) => {
+      const matches = filter === "all" || card.dataset.category === filter;
 
-        if (matches) {
-          card.classList.remove("card-hidden");
-          requestAnimationFrame(() => {
-            requestAnimationFrame(() => card.classList.remove("card-hiding"));
-          });
-        } else {
-          card.classList.add("card-hiding");
-          card.addEventListener(
-            "transitionend",
-            () => card.classList.add("card-hidden"),
-            { once: true }
-          );
-        }
-      });
+      if (matches) {
+        card.classList.remove("card-hidden");
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => card.classList.remove("card-hiding"));
+        });
+      } else {
+        card.classList.add("card-hiding");
+        
+        card.addEventListener(
+          "transitionend",
+          (e) => {
+            // Trava de segurança: só oculta se a transição for a de opacidade 
+            // e se o card ainda estiver com a classe de sumiço
+            if (e.propertyName === "opacity" && card.classList.contains("card-hiding")) {
+              card.classList.add("card-hidden");
+            }
+          },
+          { once: true }
+        );
+      }
     });
   });
+});

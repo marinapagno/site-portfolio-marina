@@ -7,80 +7,78 @@ const translations = {
     },
     hero: {
       label:   "Portfólio · 2026",
-      tagline: "Jornalismo, estratégia digital e desenvolvimento web — onde a palavra encontra o código.",
+      tagline: "Gestão de Produto, Tecnologia e Comunicação — unindo visão de usuário, código e storytelling com dados.",
       cta:     "Ver projetos →",
     },
     about: {
       label: "Quem sou",
       title: "Sobre mim",
-      body:  "Sou jornalista com 13 anos de experiência em TV, rádio, impresso e digital, com passagens pelo Grupo RBS, Globo e Ministério da Saúde. Hoje, estou em transição para o desenvolvimento web, unindo o que sempre fiz de melhor — contar histórias — com a habilidade de construir as interfaces onde elas ganham vida.",
-      awards: "Fui reconhecida em 2023 como a 8ª jornalista mais premiada do Brasil, segundo o Portal dos Jornalistas. Entre os prêmios: Prêmio ARI de Jornalismo e 9º Prêmio ABP de Jornalismo (ambos em 2023), pelo especial sobre vício em celular veiculado no G1. Também venci o Prêmio RBS 2017 como revelação do ano na Rádio Gaúcha, e o 10º Prêmio EPTC de Educação para o Trânsito.",
-
+      body1: "Depois de 14 anos em comunicação, estou expandindo minha atuação para produto e tecnologia. Não é mudança de área, é continuação do mesmo trabalho, só que por outro caminho. Passei pelas principais redações do país e coordenei campanhas nacionais no Ministério da Saúde.",
+      body2: "Hoje, coordeno produtos de tecnologia na Agência Lupa. Idealizo, projeto e gerencio sistemas, com domínio prático de computação em nuvem e IA. Onde times técnicos têm lacunas, eu entro com comunicação clara, visão de usuário, storytelling com dados e capacidade de traduzir o complexo.",
+      awards: "Em 2023/24, fui reconhecida como uma das jornalistas mais premiadas do Brasil. Cursando Engenharia de Software e atuando como gestora de produto, transito entre times técnicos e de negócio com comunicação, autonomia e foco na entrega de valor.",
+      skills: {
+        s1: "Engenharia de Software · Instituto Infnet",
+        s2: "Comunicação Social - Jornalismo · UFRGS",
+        s3: "Gestão de Produtos · Automação com IA",
+        s4: "Comunicação Institucional · Liderança de times"
+      }
     },
     projects: {
       label: "Trabalhos selecionados",
       title: "Projetos",
       viewLink: "Ver projeto →",
-      j1: {
-        title: "Programa 'Saúde News'",
-        desc:  "Programa diário sobre a pandemia de Covid-19 criado para as mídias sociais do Ministério da Saúde. Participei da criação, roteiros, coordenação e apresentação.",
+      internalLink: "Ferramenta interna",
+      p1: {
+        title: "Projeto VigIA",
+        desc: "Página de monitoramento de deepfakes nas Eleições 2026 pela Agência Lupa. Responsável pela estruturação do front-end, mapeamento de requisitos com usuários e gestão do backlog, garantindo entregas ágeis e melhorias contínuas.",
       },
-      j2: {
-        title: "Série 'A Vida Militar'",
-        desc:  "Série de vídeos motivacionais para o Instagram da Marinha do Brasil. Responsável pela criação, roteiros, seleção de imagens e edição.",
+      p2: {
+        title: "Monitor de Editais (IA)",
+        desc: "Ferramenta interna automatizada com Python e API do Google Gemini para busca de financiamentos. Arquitetura em Google Cloud, automação de horários e front-end integrado ao banco Firestore.",
       },
-      j3: {
-        title: "Estratégia digital para autoridades",
-        desc: "Coordenação de comunicação digital ao lado do ministro Paulo Teixeira, no Ministério do Desenvolvimento Agrário. Planejamento de campanhas e gestão de redes sociais.",
-      },
-      j4: {
-        title: "Estratégia digital para advogados",
-        desc: "Projetos de marketing jurídico para advogados e escritórios de advocacia, com planejamento de conteúdo, gestão de redes sociais e posicionamento de marca.",
-      },
-      a1: {
-        title: "Ministério da Saúde",
-        desc:  "Assessoria de imprensa durante a pandemia de Covid-19 e a campanha nacional de vacinação. Atuação em gestão de crise, produção de conteúdo institucional e relacionamento com a imprensa em um dos momentos mais críticos da saúde pública brasileira.",
-      },
-      a2: {
-        title: "Sulgás",
-        desc:  "Assessoria de imprensa com atuação em gestão de reputação, monitoramento de mídia, preparação de porta-vozes e gerenciamento de crises.",
-      },
-      a3: {
-        title: "Embratur, Sindicerv e Sebrae",
-        desc: "Assessoria de imprensa na Embratur, no Sindicerv e no Sebrae Nacional, em um projeto especial para a COP30. Foco em planejamento estratégico, produção de conteúdo e relacionamento com jornalistas."
+      p3: {
+        title: "Plataforma Lupeiros",
+        desc: "Liderança no redesign técnico e planejamento de UI/UX da plataforma educacional. Especificações de layout HTML/CSS e estruturação de arquitetura serverless utilizando Cloud Run e Firebase.",
       },
       d1: {
-        title: "Portfólio Pessoal",
-        desc:  "Este site — construído do zero com HTML, CSS e JavaScript puro. Design editorial, bilíngue e responsivo.",
+        title: "Landing Page Jurídica",
+        desc: "Landing page institucional desenvolvida do zero com HTML, CSS e JavaScript para uma advogada trabalhista, com foco em conversão e identidade visual.",
       },
       d2: {
-        title: "Landing Page",
-        desc:  "Landing page desenvolvida para uma advogada trabalhista, com HTML e CSS, focada em conversão e identidade visual da marca.",
+        title: "CRM Jurídico",
+        desc: "Sistema full-stack para gestão de processos e clientes de um escritório de advocacia trabalhista. Back-end construído em Node.js/Express com banco PostgreSQL.",
       },
       d3: {
-        title: "GitHub",
-        desc: "Repositório com projetos de estudo em HTML, CSS, JavaScript e Python — parte da minha transição para o desenvolvimento web e da graduação em Engenharia de Software pelo Instituto Infnet."
+        title: "Desenvolvimento Web",
+        desc: "Este portfólio (construído do zero sem frameworks) e meu repositório no GitHub, incluindo algoritmos e estruturação de dados em Python da minha graduação em Engenharia de Software.",
       },
-      r1: { 
-        title: "G1 / Globo", 
-        desc: "Repórter de ciência e saúde no portal G1 e na GloboNews, em São Paulo. Reportagens que viraram manchete nacional com mais de 100 mil visualizações em 24 horas. Roteirista dos podcasts O Assunto e Resumão." },
-
-      r2: { 
+      c1: {
+        title: "Ministério da Saúde",
+        desc: "Liderança de equipes multidisciplinares e coordenação nacional de comunicação digital durante a campanha de vacinação contra a Covid-19, englobando gestão de crise e fluxos de informação.",
+      },
+      c2: {
+        title: "Sulgás",
+        desc: "Coordenação de comunicação institucional e gerenciamento de crises junto à imprensa. Elaboração de estratégias de divulgação e formulação de notas para grandes operações, como o projeto de interiorização do gás natural no RS.",
+      },
+      c3: {
+        title: "G1 / Globo",
+        desc: "Repórter de ciência e saúde no G1 e GloboNews. Roteirização e edição dos podcasts O Assunto e Resumão, transformando temas complexos em narrativas de impacto nacional.",
+      },
+      c4: {
         title: "Grupo RBS",
-        desc: "Repórter e editora na Rádio Gaúcha, RBS TV e GZH. Correspondente em Brasília cobrindo os três poderes. Eleita revelação de 2017 na Rádio Gaúcha pelo Prêmio RBS." },
-
+        desc: "Repórter, editora e correspondente em Brasília para Rádio Gaúcha, RBS TV e GZH. Cobertura multiplataforma dos três poderes. Eleita revelação de 2017 na Rádio Gaúcha.",
+      }
     },
     filter: {
-      all:        "Todos",
-      journalism: "Digital",
-      dev:        "Dev",
-      pr:         "Assessoria",
-      newsroom:   "Redação"
+      all:     "Todos",
+      product: "Produto & IA",
+      dev:     "Dev",
+      comms:   "Comunicação & Estratégia"
     },
     contact: {
       label: "Vamos conversar",
       title: "Contato",
-      body:  "Aberta a projetos e colaborações em jornalismo, comunicação estratégica e desenvolvimento web.",
+      body:  "Aberta a novos desafios em gestão de produtos, tecnologia e comunicação estratégica.",
     },
     footer: {
       made: "Feito com HTML, CSS & JS",
@@ -95,79 +93,78 @@ const translations = {
     },
     hero: {
       label:   "Portfolio · 2026",
-      tagline: "Journalism, digital strategy and web development — where words meet code.",
+      tagline: "Product Management, Technology & Communications — uniting user vision, code, and data storytelling.",
       cta:     "View projects →",
     },
     about: {
       label: "Who I am",
       title: "About me",
-      body:  "I'm a journalist with 13 years of experience across TV, radio, print and digital media, including stints at Grupo RBS, Globo and the Ministry of Health. Today I'm transitioning into web development, combining what I've always done best — telling stories — with the ability to build the interfaces where those stories come to life.",
-      awards: "In 2023 I was recognised as the 8th most award-winning journalist in Brazil, according to Portal dos Jornalistas. Awards include the ARI Journalism Prize and the 9th ABP Journalism Prize (both in 2023) for a special report on smartphone addiction published on G1. I also won the RBS Prize 2017 as journalist of the year at Rádio Gaúcha, and the 10th EPTC Road Safety Education Prize.",
+      body1: "After 14 years in communications, I am expanding into product and technology. It is not a career change, but a continuation of the same work through a different path. I have worked in major newsrooms and coordinated national campaigns at the Ministry of Health.",
+      body2: "Today, I am the Product Coordinator at Agência Lupa. I design and manage systems, with practical domain in cloud computing and AI. Where technical teams have gaps, I bring clear communication, user vision, data storytelling, and the ability to translate complex concepts.",
+      awards: "In 2023/24, I was recognized as one of the most awarded journalists in Brazil. Currently studying Software Engineering and working as a Product Manager, I bridge the gap between technical and business teams with communication, autonomy, and a strong focus on value delivery.",
+      skills: {
+        s1: "Software Engineering · Instituto Infnet",
+        s2: "Social Communication - Journalism · UFRGS",
+        s3: "Product Management · AI Automation",
+        s4: "Institutional Communication · Team Leadership"
+      }
     },
     projects: {
       label: "Selected works",
       title: "Projects",
       viewLink: "View project →",
-      j1: {
-        title: "'Saúde News' Programme",
-        desc:  "Daily programme about the Covid-19 pandemic created for the Ministry of Health's social media channels. I was involved in concept, scripting, coordination and presenting.",
+      internalLink: "Internal tool",
+      p1: {
+        title: "VigIA Project",
+        desc: "Deepfake monitoring page for the 2026 Elections by Agência Lupa. Responsible for front-end structuring, user requirements mapping, and backlog management, ensuring agile deliveries and continuous improvements.",
       },
-      j2: {
-        title: "'A Vida Militar' Series",
-        desc:  "Series of motivational videos for the Brazilian Navy's Instagram. Responsible for concept, scripts, image selection and editing.",
+      p2: {
+        title: "Grants Monitor (AI)",
+        desc: "Internal tool built with Python and Google Gemini API to automate journalism grants searches. Serverless architecture on Google Cloud with Firestore database integration.",
       },
-      j3: {
-        title: "Digital strategy for public officials",
-        desc:  "Digital communications coordination alongside Minister Paulo Teixeira at the Ministry of Agrarian Development. Campaign planning and social media management.",
-      },
-      j4: {
-        title: "Digital strategy for law firms",
-        desc:  "Legal marketing projects for lawyers and law firms, covering content planning, social media management and brand positioning.",
-      },
-      a1: {
-        title: "Ministry of Health",
-        desc:  "Press relations during the Covid-19 pandemic and the national vaccination campaign. Crisis management, institutional content production and media liaison at one of the most critical moments in Brazilian public health.",
-      },
-      a2: {
-        title: "Sulgás",
-        desc:  "Press relations covering reputation management, media monitoring, spokesperson preparation and crisis handling.",
-      },
-      a3: {
-        title: "Embratur, Sindicerv and Sebrae",
-        desc:  "Press relations at Embratur, Sindicerv and Sebrae Nacional, within a special project for COP30. Focus on strategic planning, content production and journalist relations.",
+      p3: {
+        title: "Lupeiros Platform",
+        desc: "Led the technical redesign and UI/UX planning of the educational platform. Delivered HTML/CSS layout specifications and designed a serverless architecture using Cloud Run and Firebase.",
       },
       d1: {
-        title: "Personal Portfolio",
-        desc:  "This site — built from scratch with plain HTML, CSS and JavaScript. Editorial design, bilingual and responsive.",
+        title: "Legal Landing Page",
+        desc: "Institutional landing page built from scratch with plain HTML, CSS, and JS for a labor lawyer, focused on conversion and brand identity.",
       },
       d2: {
-        title: "Landing Page",
-        desc:  "Landing page built for a labour-law attorney using HTML and CSS, focused on conversion and brand identity.",
+        title: "Legal CRM",
+        desc: "Full-stack client and case management system for a labor law firm. Backend built with Node.js/Express and a PostgreSQL database.",
       },
       d3: {
-        title: "GitHub",
-        desc:  "Repository with study projects in HTML, CSS, JavaScript and Python — part of my transition into web development and my Software Engineering degree at Instituto Infnet.",
+        title: "Web Development",
+        desc: "This portfolio (built from scratch without frameworks) and my GitHub code repository, featuring Python algorithms and data structures from my Software Engineering degree.",
       },
-      r1: {
+      c1: {
+        title: "Ministry of Health",
+        desc: "Led multidisciplinary teams and coordinated the national digital communications strategy during the Covid-19 vaccination campaign, handling crisis management and information flow.",
+      },
+      c2: {
+        title: "Sulgás",
+        desc: "Institutional communications coordination and crisis management with the press. Development of promotional strategies and drafting of press releases for large-scale operations, such as the natural gas expansion project in Rio Grande do Sul.",
+      },
+      c3: {
         title: "G1 / Globo",
-        desc:  "Science and health reporter at G1 and GloboNews, São Paulo. Stories that made national headlines with over 100,000 views within 24 hours. Script writer for the podcasts O Assunto and Resumão.",
+        desc: "Science and health reporter for G1 and GloboNews. Authored national headline stories and scripted leading podcasts like O Assunto and Resumão, translating complex data into engaging narratives.",
       },
-      r2: {
+      c4: {
         title: "Grupo RBS",
-        desc:  "Reporter and editor at Rádio Gaúcha, RBS TV and GZH. Correspondent in Brasília covering all three branches of government. Named journalist of the year at Rádio Gaúcha by the RBS Prize 2017.",
-      },
+        desc: "Reporter, editor, and Brasília correspondent for Rádio Gaúcha, RBS TV, and GZH. Cross-platform coverage of the three branches of government. Named 2017 Breakthrough Journalist at Rádio Gaúcha.",
+      }
     },
     filter: {
-      all:      "All",
-      journalism: "Digital",
-      dev:      "Dev",
-      pr:       "PR",
-      newsroom: "Newsroom",
+      all:     "All",
+      product: "Product & AI",
+      dev:     "Dev",
+      comms:   "Comms & Strategy"
     },
     contact: {
       label: "Let's talk",
       title: "Contact",
-      body:  "Open to projects and collaborations in journalism, strategic communications and web development.",
+      body:  "Open to new challenges in product management, technology, and strategic communications.",
     },
     footer: {
       made: "Built with HTML, CSS & JS",
