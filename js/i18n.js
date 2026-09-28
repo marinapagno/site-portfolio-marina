@@ -38,7 +38,7 @@ const translations = {
       },
       p3: {
         title: "Plataforma Lupeiros",
-        desc: "Liderança no redesign técnico e planejamento de UI/UX da plataforma educacional. Especificações de layout HTML/CSS e estruturação de arquitetura serverless utilizando Cloud Run e Firebase.",
+        desc: "Liderança no redesign técnico e planejamento de UI/UX da plataforma educacional. Especificações de layout HTML/CSS, integração de materiais em PDF direto no código e deploy automatizado via GitHub e Vercel.",
       },
       d1: {
         title: "Landing Page Jurídica",
@@ -124,7 +124,7 @@ const translations = {
       },
       p3: {
         title: "Lupeiros Platform",
-        desc: "Led the technical redesign and UI/UX planning of the educational platform. Delivered HTML/CSS layout specifications and designed a serverless architecture using Cloud Run and Firebase.",
+        desc: "Led the technical redesign and UI/UX planning of the educational platform. Delivered HTML/CSS layout specifications, directly integrated PDF materials into the codebase, and configured automated deployment via GitHub and Vercel.",
       },
       d1: {
         title: "Legal Landing Page",
